@@ -1,9 +1,16 @@
-# Fichiers de données
-data/raw/*.csv
-data/processed/*.csv
-
-# Fichiers systèmes Python et Jupyter
-.venv/
-__pycache__/
+# Jupyter
 .ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Système et éditeur
 .DS_Store
+Thumbs.db
+.vscode/
